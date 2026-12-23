@@ -32,20 +32,6 @@ void find_maximum_submatrix_sum() {
     (void)result;
 }
 
-void measure_elias_delta_length() {
-    unsigned int values[4] = {1u, 3u, 17u, 255u};
-    int total_bits = 0;
-    for (int i = 0; i < 4; ++i) {
-        int n = 0;
-        for (unsigned int v = values[i]; v > 1u; v >>= 1) ++n;
-        int len_of_len = 0;
-        for (int v = n + 1; v > 1; v >>= 1) ++len_of_len;
-        total_bits += n + 2 * len_of_len + 1;
-    }
-    int result = total_bits;
-    (void)result;
-}
-
 void double_ended_selection_sort() {
     std::vector<int> v = {18, 6, 27, 11, 3, 22, 14, 9, 30, 1};
     std::size_t left = 0, right = v.size() - 1;
