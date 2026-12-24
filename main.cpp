@@ -9,7 +9,6 @@ extern "C" void quiet_spruce();
 int main() {
     interleave_morton_2d();
     find_maximum_submatrix_sum();
-    measure_elias_delta_length();
     double_ended_selection_sort();
     lunar_vale();
     lunar_signal();
